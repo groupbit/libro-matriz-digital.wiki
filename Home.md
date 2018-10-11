@@ -12,9 +12,10 @@ Tendrán una duración de 2 semanas, tomando como inicio los días jueves. Al pr
 
 Semanalmente, nos comprometemos a destinarle esta cantidad de horas al proyecto:
 
-* **Fede:** 7 horas
-* **Juan:** 8 horas
-* **Vale:** 14 horas
+* **Fede:** 7 horas.
+* **Juan:** 10 horas.
+* **Vale:** 14 horas.
+* **Nati:** 5 horas.
 
 ### Proceso de revisión
 
