@@ -17,11 +17,20 @@ Semanalmente, nos comprometemos a destinarle esta cantidad de horas al proyecto:
 * **Vale:** 14 horas.
 * **Nati:** 5 horas.
 
+### Flujo de trabajo
+
+Seguiremos el flujo conocido como _feature branch flow_, explicado en detalle [aquí](https://ingsw-sarmiento.github.io/2018/09/20/trabajando-en-equipo-con-git.html).
+
+Para nombrar las ramas utilizaremos una versión reducida del nombre de la issue, en minúsculas y separando las palabras con guiones. Como prefijo deberá estar el número de issue. Por ejemplo si se llama `Crear una carrera` y es la issue número 8, el nombre de la rama podría ser `8-crear-carrera`.
+
+Al crear el _pull request_ pondremos como primera línea de la descripción `Closes #8`, siendo 8 el número de la issue que estemos cerrando.
+
 ### Proceso de revisión
 
 Al finalizar una tarea crearemos un _pull request_ en el repositorio, proponiendo dos revisores al momento de subirlo. 
 
 Criterios mínimos para aprobar una revisión:
+* la descripción debe comenzar con `Closes #n`, siendo `n` el número de issue;
 * todo código de dominio debe estar acompañado por sus tests;
 * si la issue tiene un componente visual, debe incluirse una captura de pantalla que muestre el trabajo realizado;
 * no tener faltas de ortografía;
