@@ -12,7 +12,7 @@ Tendrán una duración de 2 semanas, tomando como inicio los días jueves. Al pr
 
 Semanalmente, nos comprometemos a destinarle esta cantidad de horas al proyecto:
 
-* **Fede:** 7 horas.
+* **Fede:** 6 horas.
 * **Juan:** 10 horas.
 * **Vale:** 14 horas.
 * **Nati:** 5 horas.
@@ -26,4 +26,4 @@ Criterios mínimos para aprobar una revisión:
 * si la issue tiene un componente visual, debe incluirse una captura de pantalla que muestre el trabajo realizado;
 * no tener faltas de ortografía;
 * intentar no mezclar español con inglés, excepto para las cosas "estándar" (_getters_, _setters_, métodos que tengan que ver con la base de datos, objetos de bibliotecas, etc);
-* el código debe estar formateado según los parámetros de EditorConfig que definamos.
+* el código debe estar formateado según los parámetros de [EditorConfig](https://editorconfig.org/) que definamos.
