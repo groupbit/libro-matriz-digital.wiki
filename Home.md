@@ -4,6 +4,8 @@ Trabajaremos con _Projects_ de GitHub, utilizando las columnas por defecto. Las 
 
 En la columna **In progress** deberá estar siempre lo que estemos haciendo en el momento. Nadie debería tener más de una issue en esta columna.
 
+Cada usuario deberá tener una imagen de perfil que lo identifique.
+
 ### Iteraciones
 
 Tendrán una duración de 2 semanas, tomando como inicio los días jueves. Al principio de la iteración tendremos una reunión de planificación y al final una de retrospectiva. En la semana del medio y en el día de tutorías haremos una _standup meeting_.
