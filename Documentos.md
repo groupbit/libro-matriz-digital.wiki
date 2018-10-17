@@ -13,3 +13,5 @@
 [Solicitud de inscripcion aspirante para el curso inicial](https://drive.google.com/open?id=0B-GuljEkOD2ha3BjampRNlhPYjFtdzJENWZ2N2ozOERMUHg4)
 
 [Solicitud de matriculación](https://drive.google.com/open?id=0B-GuljEkOD2ha19zd29BWDFlTmdQVHJPR3l0YlY3bkd5dkNB)
+
+[Diagrama de Entidad Relacion](https://drive.google.com/open?id=1qgzLemWTK8eLXK9dZhzeKPo_8TLVilQo)
