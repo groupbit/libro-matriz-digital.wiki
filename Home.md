@@ -25,7 +25,7 @@ Seguiremos el flujo conocido como _feature branch flow_, explicado en detalle [a
 
 Para nombrar las ramas utilizaremos una versión reducida del nombre de la issue, en minúsculas y separando las palabras con guiones. Como prefijo deberá estar el número de issue. Por ejemplo si se llama `Crear una carrera` y es la issue número 8, el nombre de la rama podría ser `8-crear-carrera`.
 
-Al crear el _pull request_ pondremos como primera línea de la descripción `Closes #8`, siendo 8 el número de la issue que estemos cerrando.
+Al crear el _pull request_ pondremos como primera línea de la descripción `Closes #8`, siendo 8 el número de la issue que estemos cerrando. Una vez aprobado el _pull request_, cerraremos la rama.
 
 ### Proceso de revisión
 
