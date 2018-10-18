@@ -29,12 +29,4 @@ Al crear el _pull request_ pondremos como primera línea de la descripción `Clo
 
 ### Proceso de revisión
 
-Al finalizar una tarea crearemos un _pull request_ en el repositorio, proponiendo dos revisores al momento de subirlo. 
-
-Criterios mínimos para aprobar una revisión:
-* la descripción debe comenzar con `Closes #n`, siendo `n` el número de issue;
-* todo código de dominio debe estar acompañado por sus tests;
-* si la issue tiene un componente visual, debe incluirse una captura de pantalla que muestre el trabajo realizado;
-* no tener faltas de ortografía;
-* intentar no mezclar español con inglés, excepto para las cosas "estándar" (_getters_, _setters_, métodos que tengan que ver con la base de datos, objetos de bibliotecas, etc);
-* el código debe estar formateado según los parámetros de [EditorConfig](https://editorconfig.org/) que definamos.
+Al finalizar una tarea crearemos un _pull request_ en el repositorio, proponiendo dos revisores al momento de subirlo. Los criterios de aprobación pueden verse en el archivo [CONTRIBUTING.md](https://github.com/ingsw-sarmiento/libro-matriz-digital/blob/master/CONTRIBUTING.md) que está en la raíz del repositorio.
