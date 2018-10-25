@@ -18,6 +18,7 @@ Semanalmente, nos comprometemos a destinarle esta cantidad de horas al proyecto:
 * **Juan:** 10 horas.
 * **Vale:** 14 horas.
 * **Nati:** 5 horas.
+* **Nahuel: ** 5 horas.
 
 ### Flujo de trabajo
 
