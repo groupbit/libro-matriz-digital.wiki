@@ -10,6 +10,10 @@ Cada usuario deberá tener una imagen de perfil que lo identifique.
 
 Tendrán una duración de 2 semanas, tomando como inicio los días jueves. Al principio de la iteración tendremos una reunión de planificación y al final una de retrospectiva. En la semana del medio y en el día de tutorías haremos una _standup meeting_.
 
+### Issues
+
+En la descripción de la issue tienen que estar claramente especificados los criterios de aceptación.
+
 ### Compromiso de tiempo
 
 Semanalmente, nos comprometemos a destinarle esta cantidad de horas al proyecto:
