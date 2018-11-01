@@ -40,5 +40,7 @@ Al finalizar una tarea crearemos un _pull request_ en el repositorio, proponiend
 
 Podremos revisar el pull requests bajandonos la rama de la siguiente manera:
 - `git fetch` y descargamos todas las ramas, luego seleccionamos la rama con `git checkout nombreDeRama`
+
 o
+
 - `git fetch origin pull/ID/head:BRANCHNAME` el ID es el id de la issue y la branchname es el nombre que tiene la rama, y luego repetimos el paso del `git checkout nombreDeRama`
