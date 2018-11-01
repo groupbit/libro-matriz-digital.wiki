@@ -35,3 +35,10 @@ Al crear el _pull request_ pondremos como primera línea de la descripción `Clo
 ### Proceso de revisión
 
 Al finalizar una tarea crearemos un _pull request_ en el repositorio, proponiendo dos revisores al momento de subirlo. Los criterios de aprobación pueden verse en el archivo [CONTRIBUTING.md](https://github.com/ingsw-sarmiento/libro-matriz-digital/blob/master/.github/CONTRIBUTING.md) que está en la raíz del repositorio.
+
+### Revisar pull requests bajando la rama
+
+Podremos revisar el pull requests bajandonos la rama de la siguiente manera:
+- `git fetch` y descargamos todas las ramas, luego seleccionamos la rama con `git checkout nombreDeRama`
+o
+- `git fetch origin pull/ID/head:BRANCHNAME` el ID es el id de la issue y la branchname es el nombre que tiene la rama, y luego repetimos el paso del `git checkout nombreDeRama`
