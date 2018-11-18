@@ -1,3 +1,5 @@
+### Crear una vista nueva
+
 Todas las vistas comparten un layout, que está definido en `LayoutPage` y básicamente tiene esta forma:
 
 ```html
@@ -27,3 +29,18 @@ Las vistas que hagamos van a aparecer donde está el tag `<wicket:child />`. Par
   </div>
 <wicket:extend>
 ```
+
+### Agregar un link a la barra de navegación
+
+Los links de la barra de navegación están definidos en la `LayoutPage`, concretamente en esta parte:
+
+```html
+<div class="collapse navbar-collapse" id="barra-navegacion-principal">
+	<ul class="nav navbar-nav">
+		<li><a wicket:id="alumnosPage">Alumnos</a></li>
+		<li><a wicket:id="carrerasPage">Carreras</a></li>
+	</ul>
+</div>			
+```
+
+Para agregar un link hay que crear un nuevo `<li>` allí y luego configurarlo en `LayoutPage.java`, como siempre.
