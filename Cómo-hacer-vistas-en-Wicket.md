@@ -19,7 +19,7 @@ Todas las vistas comparten un layout, que está definido en `LayoutPage` y bási
 
 Las vistas que hagamos van a aparecer donde está el tag `<wicket:child />`. Para que eso pase hay que hacer lo siguiente:
 * Crear una clase Java que herede de `LayoutPage` y no de `WebPage`.
-* Escribir solo el HTML que corresponda a nuestra vista, encerrado por los tags `<wicket:extend>`. Por ejemplo:
+* Escribir solo el HTML que corresponda a nuestra vista, encerrado por los tags `<wicket:extend>`. Para que se vea bien, es importante usar adecuadamente las `rows` de Bootstrap. Por ejemplo:
 ```html
 <wicket:extend>
   <div class="row">
