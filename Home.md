@@ -49,5 +49,4 @@ o
 Para los colores de los botones de las pantallas usaremos las siguientes clases de [Bootstrap](http://getbootstrap.com/2.3.2/base-css.html#buttons):
 - `aceptar`  btn btn-success
 - `cancelar` btn btn-default
-- `crear` btn btn-primary
-- `editar` btn btn-info
+- `guardar` btn btn-primary
