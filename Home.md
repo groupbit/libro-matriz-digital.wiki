@@ -45,8 +45,4 @@ o
 
 - `git fetch origin pull/ID/head:BRANCHNAME` el ID es el id de la issue y la branchname es el nombre que tiene la rama, y luego repetimos el paso del `git checkout nombreDeRama`
 
-### Criterios estéticos
-Tanto los botones que crean como los que editan algo se llamarán _GUARDAR_  .Para los colores de los botones de las pantallas usaremos las siguientes clases de [Bootstrap](http://getbootstrap.com/2.3.2/base-css.html#buttons):
-- `aceptar`  btn btn-success
-- `cancelar` btn btn-default
-- `guardar` btn btn-success
+
