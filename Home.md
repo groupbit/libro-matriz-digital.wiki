@@ -50,4 +50,4 @@ Para los colore de los botones de las pantallas usaremos las siguientes clases d
 - `aceptar`  btn btn-success
 - `cancelar` btn btn-default
 - `crear` btn btn-primary
-- `editar` a definir
+- `editar` btn btn-info
