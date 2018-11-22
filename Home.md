@@ -44,3 +44,10 @@ Podremos revisar el pull requests bajandonos la rama de la siguiente manera:
 o
 
 - `git fetch origin pull/ID/head:BRANCHNAME` el ID es el id de la issue y la branchname es el nombre que tiene la rama, y luego repetimos el paso del `git checkout nombreDeRama`
+
+### Criterios estéticos
+Para los colore de los botones de las pantallas usaremos las siguientes clases de [Bootstrap](http://getbootstrap.com/2.3.2/base-css.html#buttons):
+- `aceptar`  btn btn-success
+- `cancelar` btn btn-default
+- `crear` btn btn-primary
+- `editar` a definir
