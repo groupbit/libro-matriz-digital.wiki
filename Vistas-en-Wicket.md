@@ -48,10 +48,10 @@ Los links de la barra de navegación están definidos en la `LayoutPage`, concre
 
 ```html
 <div class="collapse navbar-collapse" id="barra-navegacion-principal">
-	<ul class="nav navbar-nav">
-		<li><a wicket:id="alumnosPage">Alumnos</a></li>
-		<li><a wicket:id="carrerasPage">Carreras</a></li>
-	</ul>
+  <ul class="nav navbar-nav">
+    <li><a wicket:id="alumnosPage">Alumnos</a></li>
+    <li><a wicket:id="carrerasPage">Carreras</a></li>
+  </ul>
 </div>			
 ```
 
