@@ -38,7 +38,8 @@ Por ejemplo:
         <p>Sí, todo va en una row</p>
       </div>
     </div>
-  </div><wicket:extend>
+  </div>
+<wicket:extend>
 ```
 
 ### Agregar un link a la barra de navegación
