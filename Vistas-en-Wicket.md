@@ -1,3 +1,7 @@
+### Recursos útiles
+
+Cómo hacer un selector/dropdown/combobox: https://cwiki.apache.org/confluence/display/WICKET/DropDownChoice+Examples
+
 ### Crear una vista nueva
 
 Todas las vistas comparten un layout, que está definido en `LayoutPage` y básicamente tiene esta forma:
