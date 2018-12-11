@@ -1,6 +1,6 @@
 ### Recursos útiles
 
-Cómo hacer un selector/dropdown/combobox: https://cwiki.apache.org/confluence/display/WICKET/DropDownChoice+Examples
+* Cómo hacer un selector/dropdown/combobox: https://cwiki.apache.org/confluence/display/WICKET/DropDownChoice+Examples
 
 ### Crear una vista nueva
 
