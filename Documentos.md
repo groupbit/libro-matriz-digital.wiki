@@ -15,3 +15,5 @@
 [Solicitud de matriculación](https://drive.google.com/open?id=0B-GuljEkOD2ha19zd29BWDFlTmdQVHJPR3l0YlY3bkd5dkNB)
 
 [Diagrama de Entidad Relacion](https://drive.google.com/open?id=1qgzLemWTK8eLXK9dZhzeKPo_8TLVilQo)
+
+[Visual Stories Mapping](https://drive.google.com/open?id=1XGQlWTW0uNiNnCYJ_sJZsDQE3xghOCmQ)
